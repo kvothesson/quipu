@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "monkey_d_luffy",
+      "canonical_name": "Monkey D. Luffy",
+      "aliases": [
+        "Luffy",
+        "Luffy-san",
+        "hombre de goma"
+      ],
+      "type": "crew",
+      "ep_introduced": 1,
+      "arc_introduced": "East Blue",
+      "dead": false,
+      "ep_died": null,
+      "bio": ""
+    },
+    {
+      "id": "coby",
+      "canonical_name": "Coby",
+      "aliases": [],
+      "type": "ally",
+      "ep_introduced": 1,
+      "arc_introduced": "East Blue",
+      "dead": false,
+      "ep_died": null,
+      "bio": ""
+    },
+    {
+      "id": "alvida",
+      "canonical_name": "Alvida",
+      "aliases": [
+        "Alvida-sama",
+        "portadora del garrote",
+        "mujer pirata Alvida"
+      ],
+      "type": "villain",
+      "ep_introduced": 1,
+      "arc_introduced": "East Blue",
+      "dead": false,
+      "ep_died": null,
+      "bio": ""
+    },
+    {
+      "id": "gold_roger",
+      "canonical_name": "Gold Roger",
+      "aliases": [
+        "Rey de los Piratas",
+        "Gol D. Roger"
+      ],
+      "type": "emperor",
+      "ep_introduced": 1,
+      "arc_introduced": "East Blue",
+      "dead": false,
+      "ep_died": null,
+      "bio": ""
+    },
+    {
+      "id": "roronoa_zoro",
+      "canonical_name": "Roronoa Zoro",
+      "aliases": [
+        "Zoro",
+        "Cazador de Piratas",
+        "Pirate Hunter"
+      ],
+      "type": "neutral",
+      "ep_introduced": 1,
+      "arc_introduced": "East Blue",
+      "dead": false,
+      "ep_died": null,
+      "bio": ""
+    },
+    {
+      "id": "grand_line",
+      "canonical_name": "Grand Line",
+      "aliases": [],
+      "type": "otro",
+      "ep_introduced": 1,
+      "arc_introduced": "East Blue",
+      "dead": false,
+      "ep_died": null,
+      "bio": "",
+      "is_place": true
+    },
+    {
+      "id": "base_de_la_marina",
+      "canonical_name": "Base de la Marina",
+      "aliases": [],
+      "type": "otro",
+      "ep_introduced": 1,
+      "arc_introduced": "East Blue",
+      "dead": false,
+      "ep_died": null,
+      "bio": "",
+      "is_place": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "alvida",
+      "to": "coby",
+      "relation": "esclavizó",
+      "ep": 1,
+      "confidence": 0.9
+    },
+    {
+      "from": "monkey_d_luffy",
+      "to": "alvida",
+      "relation": "derrota",
+      "ep": 1,
+      "confidence": 0.9
+    },
+    {
+      "from": "monkey_d_luffy",
+      "to": "coby",
+      "relation": "inspira",
+      "ep": 1,
+      "confidence": 0.9
+    },
+    {
+      "from": "monkey_d_luffy",
+      "to": "roronoa_zoro",
+      "relation": "persigue",
+      "ep": 1,
+      "confidence": 0.9
+    }
+  ]
+}

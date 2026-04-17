@@ -1,0 +1,92 @@
+{
+  "characters": [
+    {
+      "name": "Monkey D. Luffy",
+      "aliases": ["Luffy", "Luffy-san", "hombre de goma"],
+      "type": "crew",
+      "dies_in_episode": false
+    },
+    {
+      "name": "Coby",
+      "aliases": [],
+      "type": "ally",
+      "dies_in_episode": false
+    },
+    {
+      "name": "Alvida",
+      "aliases": ["Alvida-sama", "portadora del garrote", "mujer pirata Alvida"],
+      "type": "villain",
+      "dies_in_episode": false
+    },
+    {
+      "name": "Gold Roger",
+      "aliases": ["Rey de los Piratas", "Gol D. Roger"],
+      "type": "emperor",
+      "dies_in_episode": false
+    },
+    {
+      "name": "Roronoa Zoro",
+      "aliases": ["Zoro", "Cazador de Piratas", "Pirate Hunter"],
+      "type": "neutral",
+      "dies_in_episode": false
+    }
+  ],
+  "places": [
+    {
+      "name": "Grand Line",
+      "type": "otro"
+    },
+    {
+      "name": "Base de la Marina",
+      "type": "otro"
+    }
+  ],
+  "events": [
+    {
+      "description": "Gold Roger es ejecutado y sus últimas palabras sobre el One Piece desatan la Gran Era Pirata",
+      "characters": ["Gold Roger"]
+    },
+    {
+      "description": "Luffy emerge de un barril en el barco que Alvida está asaltando",
+      "characters": ["Monkey D. Luffy", "Alvida", "Coby"]
+    },
+    {
+      "description": "Luffy derrota a los piratas de Alvida con Gomu Gomu no Rocket",
+      "characters": ["Monkey D. Luffy", "Alvida"]
+    },
+    {
+      "description": "Luffy golpea a Alvida con Gomu Gomu no Pistol y escapa con Coby",
+      "characters": ["Monkey D. Luffy", "Alvida", "Coby"]
+    },
+    {
+      "description": "Coby declara que quiere entrar a la Marina para perseguir su sueño",
+      "characters": ["Coby", "Alvida"]
+    },
+    {
+      "description": "Luffy se entera de que Roronoa Zoro está preso en una base de la Marina y decide reclutarlo",
+      "characters": ["Monkey D. Luffy", "Coby", "Roronoa Zoro"]
+    }
+  ],
+  "relations": [
+    {
+      "from": "Alvida",
+      "to": "Coby",
+      "relation": "esclavizó"
+    },
+    {
+      "from": "Monkey D. Luffy",
+      "to": "Alvida",
+      "relation": "derrota"
+    },
+    {
+      "from": "Monkey D. Luffy",
+      "to": "Coby",
+      "relation": "inspira"
+    },
+    {
+      "from": "Monkey D. Luffy",
+      "to": "Roronoa Zoro",
+      "relation": "persigue"
+    }
+  ]
+}
